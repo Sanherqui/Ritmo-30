@@ -1,0 +1,15 @@
+export const theme = {
+  background: '#171D1A',
+  surface: '#202925',
+  surfaceRaised: '#29342E',
+  surfaceSoft: '#303B34',
+  line: '#3A463E',
+  text: '#E8ECE4',
+  muted: '#A5B0A5',
+  subtle: '#78857B',
+  sage: '#A7B79E',
+  sageDark: '#71836F',
+  sand: '#C8BBA4',
+  warning: '#C8B99B',
+  danger: '#B98E87',
+};

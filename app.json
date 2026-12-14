@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Ritmo 30",
+    "slug": "ritmo-30",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#171D1A"
+    },
+    "android": {
+      "package": "com.personal.ritmo30",
+      "permissions": [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.personal.ritmo30"
+    },
+    "plugins": [
+      "expo-notifications"
+    ]
+  }
+}
